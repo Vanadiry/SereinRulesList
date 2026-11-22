@@ -7,6 +7,8 @@
     "files": {
         "HMCL.toml": "fb2daf69cebf",
         "osu.toml": "7d48df3420f6",
-        "PrismLauncher.toml": "9267d22cdb25"
+        "PrismLauncher.toml": "9267d22cdb25",
+        "PvZPortable.toml": "8f400e720724",
+        "ZumaPortable.toml": "e86cfab3aff3"
     }
 }

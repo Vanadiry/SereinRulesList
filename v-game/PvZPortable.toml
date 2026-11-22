@@ -1,0 +1,27 @@
+[info]
+app_id = "PvZPortable"
+name = "PvZ-Portable"
+description = "植物大战僵尸 重制版"
+official_website = "https://github.com/wszqkzqk/PvZ-Portable/releases"
+platforms = ["macos", "windows", "linux", "ios", "android"]
+
+[config]
+type = "github"
+owner = "wszqkzqk"
+repo = "PvZ-Portable"
+per_page = 10
+
+[config.macos]
+d_position = "macos-aarch64\\.zip$"
+
+[config.windows]
+d_position = "windows-msvc-x64-static\\.exe$"
+
+[config.linux]
+d_position = "linux-static-x86_64$"
+
+[config.ios]
+d_position = "ios-arm64\\.ipa$"
+
+[config.android]
+d_position = "android-arm64-v8a\\.apk$"

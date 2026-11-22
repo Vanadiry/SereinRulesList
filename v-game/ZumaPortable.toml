@@ -1,0 +1,13 @@
+[info]
+app_id = "ZumaPortable"
+name = "Zuma Portable"
+description = "祖玛 重制版"
+official_website = "https://ksylvestre.itch.io/zuma-portable"
+platforms = ["macos", "windows", "linux", "android"]
+
+[config]
+type = "html_selector"
+url = "https://ksylvestre.itch.io/zuma-portable"
+v_position = { selector = "#devlog li a", regex = "(\\d+(?:\\.\\d+)*)" }
+d_position = { selector = ".buy_row a.buy_btn", attr = "href" }
+download_method = "browser"
