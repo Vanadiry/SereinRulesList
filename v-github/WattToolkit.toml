@@ -11,10 +11,10 @@ owner = "BeyondDimension"
 repo = "SteamTools"
 
 [config.macos]
-d_position = "\\.dmg$"
+d_position = "osx_arm64_aot\\.dmg$"
 
 [config.windows]
-d_position = "\\.exe$"
+d_position = "win_x64_aot\\.exe$"
 
 [config.linux]
-d_position = "linux"
+d_position = "linux_x64_aot\\.tgz$"
