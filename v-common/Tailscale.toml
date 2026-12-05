@@ -15,8 +15,8 @@ v_position = { selector = "#macos a[href*='pkg']", attr = "href", regex = "Tails
 d_position = { selector = "#macos a[href*='pkg']", attr = "href" }
 
 [config.windows]
-v_position = { selector = "#windows a[href*='full']", attr = "href", regex = "full-(.*)\\.exe"}
-d_position = { selector = "#windows a[href*='full']", attr = "href" }
+v_position = { selector = "a[href$='-amd64.msi']", attr = "href", regex = "setup-(\\d+(?:\\.\\d+)*)-amd64\\.msi" }
+d_position = { selector = "a[href$='-amd64.msi']", attr = "href" }
 
 [config.android]
 v_position = { selector = "#android a[href*='universal']", attr = "href", regex = "universal-(.*)\\.apk"}
