@@ -1,5 +1,5 @@
 {
-    "version": 6,
+    "version": 7,
     "known_extensions": [
         "exe",
         "zip",
@@ -50,6 +50,7 @@
         "-canary",
         "-win",
         "_stable",
-        "-lazer"
+        "-lazer",
+        " (Latest)"
     ]
 }
