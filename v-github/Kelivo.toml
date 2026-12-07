@@ -1,0 +1,26 @@
+[info]
+app_id = "Kelivo"
+name = "Kelivo"
+description = "LLM 聊天客户端"
+official_website = "https://github.com/Chevey339/kelivo/releases"
+platforms = ["macos", "windows", "linux", "ios", "android"]
+
+[config]
+type = "github"
+owner = "Chevey339"
+repo = "kelivo"
+
+[config.macos]
+d_position = "\\+\\d+\\.dmg$"
+
+[config.windows]
+d_position = "\\+\\d+_setup\\.exe$"
+
+[config.linux]
+d_position = "\\+\\d+-x86_64\\.AppImage$"
+
+[config.ios]
+d_position = "\\.ipa$"
+
+[config.android]
+d_position = "arm64-v8a\\.apk$"
