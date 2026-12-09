@@ -4,6 +4,7 @@ name = "ApplistDetector"
 description = "安卓Root检查"
 official_website = "https://github.com/Dr-TSNG/ApplistDetector/releases"
 platforms = ["android"]
+status = ["停止维护此规则"]
 
 [config]
 type = "github"

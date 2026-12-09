@@ -1,7 +1,7 @@
 [info]
 app_id = "163MusicLyrics"
 name = "163MusicLyrics"
-status = ["暂停维护此规则"]
+status = ["停止维护此规则"]
 description = "网易云音乐歌词下载器"
 official_website = "https://github.com/jitwxs/163MusicLyrics/releases"
 platforms = ["macos", "windows", "linux"]

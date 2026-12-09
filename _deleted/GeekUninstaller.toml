@@ -4,6 +4,7 @@ name = "Geek Uninstaller"
 description = "软件卸载工具"
 official_website = "https://geekuninstaller.com/download"
 platforms = ["windows"]
+status = ["停止维护此规则"]
 
 [config]
 type = "regex"

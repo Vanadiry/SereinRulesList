@@ -5,9 +5,14 @@
     "description": "",
     "baseurl": "",
     "files": {
+        "163MusicLyrics.toml": "599d8a396ec7",
+        "ApplistDetector.toml": "fc6784612777",
         "Blender.toml": "97af91f88033",
+        "GeekUninstaller.toml": "fc3e46d2d9ad",
+        "Mouser.toml": "917c6e8e2640",
         "OracleJDK26.toml": "cc9779a52c99",
         "Ryubing.toml": "23177ca4b724",
-        "SukiSUUltra.toml": "ecd2d117d806"
+        "SukiSUUltra.toml": "ecd2d117d806",
+        "TBTool.toml": "3713ca76f587"
     }
 }
