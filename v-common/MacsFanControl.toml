@@ -1,0 +1,15 @@
+[info]
+app_id = "MacsFanControl"
+name = "Macs Fan Control"
+description = "Mac 风扇控制工具"
+official_website = "https://crystalidea.com/macs-fan-control/download"
+platforms = ["macos"]
+
+[config]
+type = "html_selector"
+url = "https://crystalidea.com/macs-fan-control/download"
+baseurl = "https://crystalidea.com"
+
+[config.macos]
+v_position = { selector = ".download-info a[href='/macs-fan-control/release-notes']" }
+d_position = { selector = ".row.download .mac a", attr = "href" }
