@@ -15,7 +15,7 @@ url = "https://raw.githubusercontent.com/Vanadiry/SereinRulesList/refs/heads/mai
 - Windows：`x86-64`，exe/msi 安装包优先
 - Linux：`x86-64`，AppImage 优先
 - iOS：仅 IPA
-- Android：`arm64-v8a`，app 优先
+- Android：`arm64-v8a`，apk 优先
 
 字体：可变的、ttf 的、中文的优先。
 
