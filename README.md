@@ -1,11 +1,6 @@
 # SereinRulesList
 
 这是 [Serein](https://github.com/Vanadiry/Serein/) 项目的官方规则源。  
-要订阅这个规则源，请在 Serein 配置中的 `[[rule_sources]]` 部分，加入下面内容：
-
-```text
-url = "https://raw.githubusercontent.com/Vanadiry/SereinRulesList/refs/heads/main/_source.json"
-```
 
 ## 收录架构和版本规则
 
@@ -25,6 +20,22 @@ url = "https://raw.githubusercontent.com/Vanadiry/SereinRulesList/refs/heads/mai
 这些不再维护的规则文件会在 `_deleted` 目录保留一段时间，在你检查更新时，会弹出提示来提醒你尽快迁移。  
 之后，在合适的时间，将会删除它们。
 
-## 贡献
+## 在 Serein 中订阅
 
-感谢你愿意为 SereinRulesList 贡献数据，请阅读[贡献指南](CONTRIBUTING.md)。
+Serein 已经默认订阅这个规则源。  
+要手动订阅，请在 Serein 配置中合入下面内容：
+
+```toml
+[sources]
+rules = [
+  "https://raw.githubusercontent.com/Vanadiry/SereinRulesList/refs/heads/main/_source.json"
+]
+profiles = [
+  "https://raw.githubusercontent.com/Vanadiry/SereinRulesList/refs/heads/main/profile.json"
+]
+```
+
+## 贡献和许可
+
+感谢你愿意为 SereinRulesList 贡献数据，请阅读[贡献指南](CONTRIBUTING.md)。  
+本仓库内容使用 MIT 协议开源，为 SereinRulesList 提交的贡献内容默认以 MIT 协议发布。
