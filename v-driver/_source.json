@@ -5,7 +5,6 @@
     "description": "",
     "baseurl": "",
     "files": {
-        "Squirrel.toml": "b94f189e0688",
-        "Weasel.toml": "25decd2075ef"
+        "Rime.toml": "bfef19b6bd7d"
     }
 }

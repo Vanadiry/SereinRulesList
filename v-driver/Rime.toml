@@ -1,0 +1,19 @@
+[info]
+app_id = "Rime"
+name = "Rime"
+description = "中州韵输入法引擎"
+official_website = "https://rime.im/"
+platforms = ["macos", "windows"]
+
+[config]
+type = "github"
+
+[config.macos]
+owner = "rime"
+repo = "squirrel"
+d_position = "\\.pkg$"
+
+[config.windows]
+owner = "rime"
+repo = "weasel"
+d_position = "\\.exe$"
