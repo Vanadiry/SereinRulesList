@@ -12,4 +12,4 @@ v_position = { selector = "a[href*='sdk.zip']", attr = "href", regex = "dl/(\\d+
 d_position = { selector = "a[href*='sdk.zip']", attr = "href" }
 
 [config.extra]
-d_position = { selector = "a[href$='-rapt.zip'], a[href$='-renios.zip'], a[href$='-web.zip'], a[href$='-source.tar.bz2']", attr = "href", all = true }
+d_position = { selector = "a[href$='-rapt.zip'], a[href$='-renios.zip'], a[href$='-web.zip'], a[href$='-source.tar.bz2']", attr = "href", take = "all" }

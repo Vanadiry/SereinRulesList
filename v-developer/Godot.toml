@@ -9,6 +9,7 @@ platforms = ["macos", "windows", "linux"]
 type = "github"
 owner = "godotengine"
 repo = "godot"
+take = "max"
 
 [config.macos]
 d_position = "stable_macos\\.universal"

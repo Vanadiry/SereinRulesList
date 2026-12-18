@@ -1,0 +1,29 @@
+[info]
+app_id = "Blender"
+name = "Blender"
+description = "建模工具"
+official_website = "https://www.blender.org/download/"
+platforms = ["macos", "windows", "linux"]
+
+[pre_request.001]
+url = "https://download.blender.org/release/"
+type = "html_selector"
+baseurl = "https://download.blender.org/release/"
+position = { selector = "a[href^='Blender']", attr = "href", regex = "(Blender\\d+(?:\\.\\d+)*/)", take = "max" }
+
+[config]
+type = "html_selector"
+baseurl = "{pre_request}"
+download_method = "browser"
+
+[config.macos]
+v_position = { selector = "a[href$='-macos-arm64.dmg']", attr = "href", regex = "blender-(\\d+(?:\\.\\d+)*)-macos-arm64\\.dmg", take = "max" }
+d_position = { selector = "a[href$='-macos-arm64.dmg']", attr = "href", take = "max" }
+
+[config.windows]
+v_position = { selector = "a[href$='-windows-x64.msi']", attr = "href", regex = "blender-(\\d+(?:\\.\\d+)*)-windows-x64\\.msi", take = "max" }
+d_position = { selector = "a[href$='-windows-x64.msi']", attr = "href", take = "max" }
+
+[config.linux]
+v_position = { selector = "a[href$='-linux-x64.tar.xz']", attr = "href", regex = "blender-(\\d+(?:\\.\\d+)*)-linux-x64\\.tar\\.xz", take = "max" }
+d_position = { selector = "a[href$='-linux-x64.tar.xz']", attr = "href", take = "max" }

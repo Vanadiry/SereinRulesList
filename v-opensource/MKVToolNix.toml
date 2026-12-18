@@ -5,14 +5,22 @@ description = "MKV工具集"
 official_website = "https://mkvtoolnix.download/downloads.html"
 platforms = ["macos", "windows"]
 
+[pre_request.001.macos]
+url = "https://mkvtoolnix.download/macos/releases/"
+type = "html_selector"
+baseurl = "https://mkvtoolnix.download/macos/releases/"
+position = { selector = "a[href^='./'][href$='/']", attr = "href", regex = "\\./(\\d+(?:\\.\\d+)*/)", take = "max" }
+
 [config]
 type = "regex"
 url = "https://mkvtoolnix.download/downloads.html"
 v_position = "href=\"windows/releases/(.*)/mkvtoolnix-64-bit.*exe"
 
 [config.macos]
-d_type = "direct"
-d_url = "https://mkvtoolnix.download/macos/releases/{version}/"
+type = "html_selector"
+baseurl = "{pre_request.001}"
+v_position = { selector = "a[href$='-universal.dmg']", attr = "href", regex = "MKVToolNix-(\\d+(?:\\.\\d+)*)-" }
+d_position = { selector = "a[href$='-universal.dmg']", attr = "href", regex = "\\./(MKVToolNix-[^/]+-universal\\.dmg)$" }
 
 [config.windows]
 baseurl = "https://mkvtoolnix.download/"
