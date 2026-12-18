@@ -12,7 +12,7 @@ repo = "godot"
 take = "max"
 
 [config.macos]
-d_position = "stable_macos\\.universal"
+d_position = "stable_macos\\.arm64\\.zip$"
 
 [config.windows]
 d_position = "win64\\.exe(\\.zip)?$"

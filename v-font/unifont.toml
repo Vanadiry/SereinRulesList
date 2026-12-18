@@ -5,11 +5,16 @@ description = "通用点阵字体"
 official_website = "https://www.unifoundry.com/unifont/index.html"
 platforms = ["font"]
 
+[pre_request.001]
+url = "https://ftp.gnu.org/gnu/unifont/"
+type = "regex"
+baseurl = "https://ftp.gnu.org/gnu/unifont"
+position = { regex = '<a href="(unifont-\d+(?:\.\d+)*/)"', take = "max" }
+
 [config]
 type = "regex"
-url = "https://www.unifoundry.com/unifont/index.html"
-baseurl = "https://www.unifoundry.com"
+baseurl = "{pre_request.001}"
 
 [config.font]
-v_position = "unifont-(\\d+(?:\\.\\d+)*)\\.otf"
-d_position = "<a href=\"(/pub/unifont[^\"]+\\.otf)\""
+v_position = '<a href="unifont-(\d+(?:\.\d+)*)\.otf"'
+d_position = '<a href="(unifont-\d+(?:\.\d+)*\.otf)"'
