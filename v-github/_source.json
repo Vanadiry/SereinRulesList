@@ -75,14 +75,9 @@
         "SigilEnhanced.toml": "33bb0af06b97",
         "SmsForwarder.toml": "dd611f7d4032",
         "StikDebug.toml": "5a32bc991961",
-        "SukiSUNova.toml": "926eef18a39e",
-        "TrickyAddon.toml": "c5dbb3247b0c",
-        "TrickyStore.toml": "488477eb0260",
         "UVR.toml": "ddee9c3e0cb2",
-        "Vector.toml": "6ac8fd2a1348",
         "VideoSubtitleExtractor.toml": "5085da2a1729",
         "waifu2x-caffe.toml": "fb2d8415b9f2",
-        "WattToolkit.toml": "03434478fbc9",
-        "ZygiskNext.toml": "27d528f810b0"
+        "WattToolkit.toml": "03434478fbc9"
     }
 }
