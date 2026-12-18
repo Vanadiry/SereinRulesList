@@ -1,5 +1,6 @@
 {
-    "version": 7,
+    "profile_id": "official",
+    "version": 8,
     "known_extensions": [
         "exe",
         "zip",
