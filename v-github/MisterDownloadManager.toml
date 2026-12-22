@@ -1,0 +1,23 @@
+[info]
+app_id = "MisterDownloadManager"
+name = "Mister Download Manager"
+description = "下载管理器"
+official_website = "https://github.com/anefzaoui/misterdownloadmanager/releases"
+platforms = ["macos", "windows", "linux", "android"]
+
+[config]
+type = "github"
+owner = "anefzaoui"
+repo = "misterdownloadmanager"
+
+[config.macos]
+d_position = "-macos-arm64\\.dmg$"
+
+[config.windows]
+d_position = "-setup\\.exe$"
+
+[config.linux]
+d_position = "-linux-x86_64\\.AppImage$"
+
+[config.android]
+d_position = "-android-arm64-v8a\\.apk$"
