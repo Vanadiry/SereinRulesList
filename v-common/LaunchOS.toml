@@ -1,0 +1,14 @@
+[info]
+app_id = "LaunchOS"
+name = "LaunchOS"
+description = "macOS Launchpad 替代工具"
+official_website = "https://launchosapp.com/"
+platforms = ["macos"]
+
+[config]
+type = "html_selector"
+url = "https://launchosapp.com/download/thanks/"
+
+[config.macos]
+v_position = { selector = "a[href$='.dmg']", attr = "href", regex = "LaunchOS-(\\d+(?:\\.\\d+)*)-" }
+d_position = { selector = "a[href$='.dmg']", attr = "href" }

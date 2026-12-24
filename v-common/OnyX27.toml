@@ -1,0 +1,14 @@
+[info]
+app_id = "OnyX27"
+name = "OnyX for macOS 27"
+description = "macOS 27 系统维护工具"
+official_website = "https://www.titanium-software.fr/en/onyx.html"
+platforms = ["macos"]
+
+[config]
+type = "html_selector"
+url = "https://www.titanium-software.fr/en/onyx.html"
+
+[config.macos]
+v_position = { selector = "h2", regex = "OnyX (\\d+(?:\\.\\d+)*)" }
+d_position = { selector = "a[href$='/27/OnyX.dmg']", attr = "href" }
