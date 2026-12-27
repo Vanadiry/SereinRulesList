@@ -2,19 +2,19 @@
 app_id = "OpenCode"
 name = "OpenCode"
 description = "AI Agent"
-official_website = "https://opencode.ai/"
+official_website = "https://github.com/anomalyco/opencode/releases"
 platforms = ["windows", "macos", "linux"]
 
 [config]
-type = "json"
-url = "https://opencode.ai/update/api/latest/desktop/opencode/"
-v_position = ["version"]
+type = "github"
+owner = "anomalyco"
+repo = "opencode"
 
 [config.windows]
-d_position = ["metadata", "files", "opencode-desktop-win-x64.exe", "url"]
+d_position = "opencode-desktop-win-x64\\.exe$"
 
 [config.macos]
-d_position = ["metadata", "files", "opencode-desktop-mac-arm64.dmg", "url"]
+d_position = "opencode-desktop-mac-arm64\\.dmg$"
 
 [config.linux]
-d_position = ["metadata", "files", "opencode-desktop-linux-x86_64.AppImage", "url"]
+d_position = "opencode-desktop-linux-x86_64\\.AppImage$"
