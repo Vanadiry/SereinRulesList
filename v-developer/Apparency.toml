@@ -2,7 +2,7 @@
 app_id = "Apparency"
 name = "Apparency"
 description = "macOS app 包信息查看工具"
-official_website = "https://www.mothersruin.com/software/Apparency/"
+official_website = "https://www.mothersruin.com/software/Apparency/get.html"
 platforms = ["macos"]
 
 [config]

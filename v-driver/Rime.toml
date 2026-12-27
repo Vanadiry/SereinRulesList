@@ -2,7 +2,7 @@
 app_id = "Rime"
 name = "Rime"
 description = "中州韵输入法引擎"
-official_website = "https://rime.im/"
+official_website = "https://rime.im/download"
 platforms = ["macos", "windows"]
 
 [config]

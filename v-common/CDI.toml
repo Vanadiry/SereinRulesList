@@ -2,7 +2,7 @@
 app_id = "CDI"
 name = "CrystalDiskInfo"
 description = "硬盘检测工具"
-official_website = "https://crystalmark.info/en/"
+official_website = "https://crystalmark.info/en/download/"
 platforms = ["windows"]
 
 [config]

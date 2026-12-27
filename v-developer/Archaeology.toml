@@ -2,7 +2,7 @@
 app_id = "Archaeology"
 name = "Archaeology"
 description = "macOS 数据检查工具"
-official_website = "https://www.mothersruin.com/software/Archaeology/"
+official_website = "https://www.mothersruin.com/software/Archaeology/get.html"
 platforms = ["macos"]
 
 [config]

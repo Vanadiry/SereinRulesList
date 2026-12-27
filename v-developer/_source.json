@@ -6,8 +6,8 @@
     "baseurl": "",
     "files": {
         "AndroidStudio.toml": "4acec36811c1",
-        "Apparency.toml": "4efb5add156b",
-        "Archaeology.toml": "6077ffb05372",
+        "Apparency.toml": "aa09993040d5",
+        "Archaeology.toml": "74e175beacda",
         "ArduinoIDE.toml": "477839bc56bc",
         "Blender.toml": "e010efcc157c",
         "Bruno.toml": "95e08f0a6791",
@@ -33,7 +33,7 @@
         "Python.toml": "da70e4b0483f",
         "RenPy.toml": "3a5dd9d94a9a",
         "SourceGit.toml": "e0320cff58e7",
-        "SuspiciousPackage.toml": "46d7a5aa243d",
+        "SuspiciousPackage.toml": "81a229cc2127",
         "VSCodium.toml": "5c13e0911354",
         "Wireshark.toml": "ffb98a22d6d3"
     }

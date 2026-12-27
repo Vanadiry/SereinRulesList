@@ -2,7 +2,7 @@
 app_id = "CDM"
 name = "CrystalDiskMark"
 description = "硬盘测试工具"
-official_website = "https://crystalmark.info/en/"
+official_website = "https://crystalmark.info/en/download/"
 platforms = ["windows"]
 
 [config]

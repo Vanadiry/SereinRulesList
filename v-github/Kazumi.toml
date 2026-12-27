@@ -2,7 +2,7 @@
 app_id = "Kazumi"
 name = "Kazumi"
 description = "番剧采集与在线播放工具"
-official_website = "https://kazumi.app/"
+official_website = "https://github.com/Predidit/Kazumi/releases"
 platforms = ["windows", "macos", "linux", "android", "ios"]
 
 [config]

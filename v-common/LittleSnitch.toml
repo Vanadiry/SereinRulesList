@@ -2,7 +2,7 @@
 app_id = "LittleSnitch"
 name = "Little Snitch"
 description = "macOS 网络监控与防火墙"
-official_website = "https://obdev.at/products/littlesnitch/"
+official_website = "https://obdev.at/products/littlesnitch/download.html"
 platforms = ["macos"]
 
 [config]
