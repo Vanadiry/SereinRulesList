@@ -2,6 +2,7 @@
 app_id = "FormatFactory"
 name = "FormatFactory 格式工厂"
 description = "转码工具"
+status = ["停止维护此规则"]
 official_website = "https://www.pcgeshi.com/"
 platforms = ["windows"]
 

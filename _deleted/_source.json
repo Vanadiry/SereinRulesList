@@ -5,8 +5,7 @@
     "description": "",
     "baseurl": "",
     "files": {
-        "GeekUninstaller.toml": "fc3e46d2d9ad",
-        "OracleJDK26.toml": "cc9779a52c99",
-        "Ryubing.toml": "23177ca4b724"
+        "FormatFactory.toml": "11b3a0de61fd",
+        "GeekUninstaller.toml": "fc3e46d2d9ad"
     }
 }
