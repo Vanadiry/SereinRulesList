@@ -6,6 +6,7 @@
     "baseurl": "",
     "files": {
         "FormatFactory.toml": "11b3a0de61fd",
-        "GeekUninstaller.toml": "fc3e46d2d9ad"
+        "GeekUninstaller.toml": "fc3e46d2d9ad",
+        "NeatDownloadManager.toml": "159e5a0b6cc9"
     }
 }
