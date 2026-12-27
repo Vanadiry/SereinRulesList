@@ -64,6 +64,15 @@
 
 每当你变更了规则，都建议执行这个脚本。
 
+### 更名规则
+
+你只能更名由你创建的规则。
+
+若要更改一个规则的 AppID，你把原规则复制一份到项目根目录的 `_deleted` 子目录。  
+根据[规则表#状态](https://github.com/Vanadiry/Serein/blob/main/docs/rules/_toml.md#%E7%8A%B6%E6%80%81status)文档，对复制后的规则添加 `removed` 等级的 `status` 字段，并注明新的规则 AppID。
+
+然后，可以变更原规则的 AppID，规则文件名称需要与 AppID 一致。
+
 ### 预删除规则
 
 你只能预删除由你创建的规则。
