@@ -1,0 +1,17 @@
+[info]
+app_id = "GnuCash"
+name = "GnuCash"
+description = "开源记账软件"
+official_website = "https://github.com/Gnucash/gnucash/releases"
+platforms = ["windows", "macos"]
+
+[config]
+type = "github"
+owner = "Gnucash"
+repo = "gnucash"
+
+[config.windows]
+d_position = "\\.setup\\.exe$"
+
+[config.macos]
+d_position = "Gnucash-Arm-.*\\.dmg$"
