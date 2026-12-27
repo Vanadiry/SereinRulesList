@@ -1,7 +1,7 @@
 [info]
 app_id = "LiveContainer"
 name = "LiveContainer"
-description = "iOS侧载容器"
+description = "iOS 侧载容器"
 official_website = "https://github.com/LiveContainer/LiveContainer/releases"
 platforms = ["ios"]
 

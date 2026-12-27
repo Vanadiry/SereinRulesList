@@ -1,7 +1,7 @@
 [info]
 app_id = "StikDebug"
 name = "StikDebug"
-description = "iOS开启JIT工具"
+description = "iOS 开启 JIT 工具"
 official_website = "https://github.com/StephenDev0/StikDebug/releases"
 platforms = ["ios"]
 

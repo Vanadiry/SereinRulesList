@@ -1,7 +1,7 @@
 [info]
 app_id = "ProxyPin"
 name = "ProxyPin"
-description = "抓包工具"
+description = "HTTP(S) 抓包调试工具"
 official_website = "https://github.com/wanghongenpin/proxypin/releases"
 platforms = ["macos", "windows", "linux", "android"]
 

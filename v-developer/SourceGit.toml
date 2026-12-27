@@ -1,7 +1,7 @@
 [info]
 app_id = "SourceGit"
 name = "SourceGit"
-description = "可视化Git客户端"
+description = "可视化 Git 客户端"
 official_website = "https://github.com/sourcegit-scm/sourcegit/releases"
 platforms = ["macos", "windows", "linux"]
 

@@ -1,7 +1,7 @@
 [info]
 app_id = "Dism-pp"
 name = "Dism++"
-description = "Dism增强"
+description = "Windows 系统优化与清理工具"
 official_website = "https://github.com/Chuyu-Team/Dism-Multi-language/releases"
 platforms = ["windows"]
 

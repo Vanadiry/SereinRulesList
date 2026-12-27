@@ -1,7 +1,7 @@
 [info]
 app_id = "FreeFileSync_Donation_Private"
 name = "FreeFileSync [Donation Edition]"
-description = "FreeFileSync捐赠版"
+description = "FreeFileSync 捐赠版"
 official_website = "https://freefilesync.org/thank-you.php?tx={{token}}"
 platforms = ["windows", "macos", "linux"]
 # 需要填写 FreeFileSync_Donation_Private.token 规则变量

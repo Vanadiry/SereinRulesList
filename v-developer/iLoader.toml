@@ -1,7 +1,7 @@
 [info]
 app_id = "iLoader"
 name = "iLoader"
-description = "iOS自签名工具"
+description = "iOS 自签名工具"
 official_website = "https://github.com/nab138/iloader/releases"
 platforms = ["macos", "windows", "linux"]
 

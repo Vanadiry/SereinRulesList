@@ -1,7 +1,7 @@
 [info]
 app_id = "iDevicePair"
 name = "iDevice Pair"
-description = "iOS自签配对文件生成工具"
+description = "iOS 自签配对文件生成工具"
 official_website = "https://github.com/jkcoxson/idevice_pair/releases"
 platforms = ["macos", "windows", "linux"]
 

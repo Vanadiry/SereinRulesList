@@ -1,7 +1,7 @@
 [info]
 app_id = "rufus"
 name = "rufus"
-description = "烧写启动U盘工具"
+description = "烧写启动 U 盘工具"
 official_website = "https://github.com/pbatard/rufus/releases"
 platforms = ["windows"]
 

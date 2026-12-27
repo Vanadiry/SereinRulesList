@@ -1,7 +1,7 @@
 [info]
 app_id = "LxgwWenKai"
 name = "霞鹜文楷"
-description = "中文字体"
+description = "开源中文楷体字体"
 official_website = "https://github.com/lxgw/LxgwWenKai/releases"
 platforms = ["font"]
 

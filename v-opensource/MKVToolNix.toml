@@ -1,7 +1,7 @@
 [info]
 app_id = "MKVToolNix"
 name = "MKVToolNix"
-description = "MKV工具集"
+description = "MKV 封装与编辑工具"
 official_website = "https://mkvtoolnix.download/downloads.html"
 platforms = ["macos", "windows"]
 

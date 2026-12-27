@@ -1,7 +1,7 @@
 [info]
 app_id = "ZumaPortable"
 name = "Zuma Portable"
-description = "祖玛 重制版"
+description = "祖玛 移植版"
 official_website = "https://ksylvestre.itch.io/zuma-portable"
 platforms = ["macos", "windows", "linux", "android"]
 

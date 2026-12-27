@@ -1,7 +1,7 @@
 [info]
 app_id = "HandBrake"
 name = "HandBrake"
-description = "FFmpeg GUI"
+description = "开源视频转码工具"
 official_website = "https://github.com/HandBrake/HandBrake/releases"
 platforms = ["macos", "windows", "linux"]
 

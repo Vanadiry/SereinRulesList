@@ -1,8 +1,8 @@
 [info]
 app_id = "RyubingFK"
 name = "Ryujinx 固件和密钥"
-description = "Switch固件和密钥"
-official_website = "https://prodkeys.net/ryujinx-prod-keys-update/, https://prodkeys.net/ryujinx-firmware-v3/"
+description = "Switch 固件和密钥"
+official_website = "https://prodkeys.net/ryujinx-prod-keys-update/"
 platforms = ["key", "firmware"]
 
 [config.key]

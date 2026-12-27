@@ -1,7 +1,7 @@
 [info]
 app_id = "MultiPar"
 name = "MultiPar"
-description = "校验和计算工具"
+description = "PAR2 校验与修复工具"
 official_website = "https://github.com/Yutaka-Sawada/MultiPar/releases"
 platforms = ["windows"]
 

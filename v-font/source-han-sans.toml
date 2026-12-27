@@ -1,7 +1,7 @@
 [info]
 app_id = "source-han-sans"
 name = "思源黑体"
-description = "汉字字体"
+description = "开源 CJK 黑体字体"
 official_website = "https://github.com/adobe-fonts/source-han-sans/releases"
 platforms = ["font"]
 

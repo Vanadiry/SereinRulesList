@@ -1,7 +1,7 @@
 [info]
 app_id = "PowerShell"
 name = "PowerShell"
-description = "微软PowerShell"
+description = "跨平台命令行与脚本工具"
 official_website = "https://github.com/PowerShell/PowerShell/releases"
 platforms = ["windows"]
 

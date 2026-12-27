@@ -1,6 +1,6 @@
 [info]
 app_id = "Godot"
-name = "Godot"
+name = "Godot Engine"
 description = "游戏引擎"
 official_website = "https://github.com/godotengine/godot/releases"
 platforms = ["macos", "windows", "linux"]

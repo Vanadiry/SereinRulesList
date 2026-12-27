@@ -1,7 +1,7 @@
 [info]
 app_id = "Petrichor"
 name = "Petrichor"
-description = "macOS音乐播放器"
+description = "macOS 音乐播放器"
 official_website = "https://github.com/kushalpandya/Petrichor/releases"
 platforms = ["macos"]
 

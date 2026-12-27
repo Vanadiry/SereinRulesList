@@ -1,7 +1,7 @@
 [info]
 app_id = "OfficeToolPlus"
 name = "Office Tool Plus"
-description = "Office部署工具"
+description = "Office 部署工具"
 official_website = "https://otp.landian.vip/zh-cn/download.html"
 platforms = ["windows"]
 

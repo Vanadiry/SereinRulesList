@@ -1,6 +1,6 @@
 [info]
 app_id = "LinkChecker"
-name = "LinkChecker"
+name = "Link Checker"
 description = "死链检查工具"
 official_website = "https://wummel.github.io/linkchecker/"
 platforms = ["windows", "linux"]

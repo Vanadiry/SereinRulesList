@@ -1,7 +1,7 @@
 [info]
 app_id = "MacsFanControl"
 name = "Macs Fan Control"
-description = "Mac 风扇控制工具"
+description = "macOS 风扇控制工具"
 official_website = "https://crystalidea.com/macs-fan-control/download"
 platforms = ["macos"]
 

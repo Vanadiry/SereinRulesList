@@ -1,7 +1,7 @@
 [info]
 app_id = "HexFiend"
 name = "HexFiend"
-description = "16进制编辑器"
+description = "16 进制编辑器"
 official_website = "https://github.com/HexFiend/HexFiend/releases"
 platforms = ["macos"]
 

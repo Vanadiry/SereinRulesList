@@ -1,7 +1,7 @@
 [info]
 app_id = "Firefox"
 name = "Firefox"
-description = "浏览器"
+description = "开源网页浏览器"
 official_website = "https://www.firefox.com/zh-CN/download/all/"
 platforms = ["macos", "windows", "linux"]
 

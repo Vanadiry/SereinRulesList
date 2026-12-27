@@ -1,7 +1,7 @@
 [info]
 app_id = "OpenCode"
 name = "OpenCode"
-description = "AI Agent"
+description = "AI 编程助手"
 official_website = "https://github.com/anomalyco/opencode/releases"
 platforms = ["windows", "macos", "linux"]
 

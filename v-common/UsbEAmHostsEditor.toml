@@ -1,7 +1,7 @@
 [info]
 app_id = "UsbEAmHostsEditor"
 name = "UsbEAm Hosts Editor"
-description = "Hosts修改工具"
+description = "Hosts 修改工具"
 official_website = "https://www.dogfight360.com/blog/18627/"
 platforms = ["windows"]
 

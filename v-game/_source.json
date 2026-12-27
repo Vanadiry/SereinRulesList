@@ -5,10 +5,10 @@
     "description": "",
     "baseurl": "",
     "files": {
-        "HMCL.toml": "fb2daf69cebf",
-        "osu.toml": "7d48df3420f6",
-        "PrismLauncher.toml": "9267d22cdb25",
-        "PvZPortable.toml": "8f400e720724",
-        "ZumaPortable.toml": "e86cfab3aff3"
+        "HMCL.toml": "f6c4214c2283",
+        "osu.toml": "a7fa451b9133",
+        "PrismLauncher.toml": "4e893ff61575",
+        "PvZPortable.toml": "13cbf0f3441d",
+        "ZumaPortable.toml": "5ca87ad667eb"
     }
 }

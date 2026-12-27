@@ -1,7 +1,7 @@
 [info]
 app_id = "dotnet8DRT"
 name = ".NET 8 桌面运行时"
-description = "Windows运行时"
+description = "Windows 桌面运行时"
 official_website = "https://dotnet.microsoft.com/zh-cn/download/dotnet/8.0"
 platforms = ["windows"]
 

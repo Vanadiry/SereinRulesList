@@ -1,7 +1,7 @@
 [info]
 app_id = "Thunderbird"
 name = "Thunderbird"
-description = "邮件客户端"
+description = "开源邮件客户端"
 official_website = "https://www.thunderbird.net/zh-CN/thunderbird/all/"
 platforms = ["macos", "windows", "linux"]
 

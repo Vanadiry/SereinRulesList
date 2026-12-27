@@ -1,7 +1,7 @@
 [info]
 app_id = "ClashMetaForAndroid"
-name = "ClashMetaForAndroid"
-description = "代理工具"
+name = "Clash Meta For Android"
+description = "支持 Clash 规则的安卓代理客户端"
 official_website = "https://github.com/MetaCubeX/ClashMetaForAndroid/releases"
 platforms = ["android"]
 

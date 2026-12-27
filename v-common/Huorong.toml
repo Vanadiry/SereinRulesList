@@ -1,7 +1,7 @@
 [info]
 app_id = "Huorong"
 name = "火绒安全软件"
-description = "杀毒软件"
+description = "杀毒与安全防护软件"
 official_website = "https://www.huorong.cn/"
 platforms = ["windows"]
 

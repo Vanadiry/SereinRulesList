@@ -1,7 +1,7 @@
 [info]
 app_id = "VLC"
-name = "VLC media player"
-description = "媒体播放器"
+name = "VLC Media Player"
+description = "跨平台开源媒体播放器"
 official_website = "https://www.videolan.org/vlc/"
 platforms = ["macos", "windows"]
 

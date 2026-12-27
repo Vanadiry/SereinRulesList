@@ -1,7 +1,7 @@
 [info]
 app_id = "DownKyiCore"
 name = "DownKyiCore"
-description = "Bilibili视频下载工具"
+description = "Bilibili 视频下载工具"
 official_website = "https://github.com/crazysmile-PhD/downkyicore/releases"
 platforms = ["macos", "windows", "linux"]
 

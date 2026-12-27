@@ -1,7 +1,7 @@
 [info]
 app_id = "MisterDownloadManager"
 name = "Mister Download Manager"
-description = "下载管理器"
+description = "多线程下载管理器"
 official_website = "https://github.com/anefzaoui/misterdownloadmanager/releases"
 platforms = ["macos", "windows", "linux", "android"]
 

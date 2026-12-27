@@ -1,6 +1,6 @@
 [info]
 app_id = "MaterialFiles"
-name = "MaterialFiles"
+name = "Material Files"
 description = "文件管理器"
 official_website = "https://github.com/zhanghai/MaterialFiles/releases"
 platforms = ["android"]

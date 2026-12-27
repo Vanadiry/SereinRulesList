@@ -1,7 +1,7 @@
 [info]
 app_id = "ActivityLauncher"
-name = "ActivityLauncher"
-description = "App启动工具"
+name = "Activity Launcher"
+description = "Android 活动快捷方式工具"
 official_website = "https://github.com/ActivityLauncher/ActivityLauncher/releases"
 platforms = ["android"]
 

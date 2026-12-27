@@ -1,7 +1,7 @@
 [info]
 app_id = "CheatEngine"
 name = "Cheat Engine"
-description = "内存修改工具"
+description = "内存修改与游戏调试工具"
 official_website = "https://cheatengine.org/downloads.php"
 platforms = ["windows"]
 

@@ -2,7 +2,7 @@
 app_id = "GeoGebraCalculatorSuite"
 name = "GeoGebra Calculator Suite"
 description = "科学和图形计算器套件"
-official_website = "https://www.geogebra.org/download"
+official_website = "https://geogebra.github.io/docs/reference/en/GeoGebra_Installation/#_geogebra_calculator_suite"
 platforms = ["macos", "windows"]
 
 [config]

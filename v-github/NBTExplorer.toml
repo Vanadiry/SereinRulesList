@@ -1,7 +1,7 @@
 [info]
 app_id = "NBTExplorer"
 name = "NBTExplorer"
-description = "NBT标签编辑工具"
+description = "NBT 标签编辑工具"
 official_website = "https://github.com/jaquadro/NBTExplorer/releases"
 platforms = ["windows"]
 

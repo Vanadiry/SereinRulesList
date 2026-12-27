@@ -1,7 +1,7 @@
 [info]
 app_id = "Chromium"
 name = "Chromium"
-description = "浏览器内核"
+description = "开源浏览器"
 official_website = "https://download-chromium.appspot.com"
 platforms = ["macos", "windows", "linux"]
 

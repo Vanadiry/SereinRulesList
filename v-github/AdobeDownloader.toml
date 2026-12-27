@@ -1,7 +1,7 @@
 [info]
 app_id = "AdobeDownloader"
 name = "Adobe Downloader"
-description = "Adobe软件离线正版包下载器"
+description = "Adobe 软件离线正版包下载器"
 official_website = "https://github.com/X1a0He/Adobe-Downloader/releases"
 platforms = ["macos"]
 

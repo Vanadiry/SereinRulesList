@@ -1,7 +1,7 @@
 [info]
 app_id = "HTTrack"
 name = "HTTrack"
-description = "网页离线下载"
+description = "网站镜像与离线下载工具"
 official_website = "https://www.httrack.com/page/2/en/index.html"
 platforms = ["windows"]
 

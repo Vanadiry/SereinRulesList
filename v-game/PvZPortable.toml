@@ -1,7 +1,7 @@
 [info]
 app_id = "PvZPortable"
-name = "PvZ-Portable"
-description = "植物大战僵尸 重制版"
+name = "PvZ Portable"
+description = "植物大战僵尸 移植版"
 official_website = "https://github.com/wszqkzqk/PvZ-Portable/releases"
 platforms = ["macos", "windows", "linux", "ios", "android"]
 

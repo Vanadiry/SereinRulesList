@@ -1,7 +1,7 @@
 [info]
 app_id = "Blender"
 name = "Blender"
-description = "建模工具"
+description = "3D 创作套件"
 official_website = "https://www.blender.org/download/"
 platforms = ["macos", "windows", "linux"]
 

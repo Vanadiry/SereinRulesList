@@ -1,7 +1,7 @@
 [info]
 app_id = "Wireshark"
 name = "Wireshark"
-description = "抓包工具"
+description = "网络协议分析工具"
 official_website = "https://www.wireshark.org/download.html"
 platforms = ["macos", "windows", "linux"]
 

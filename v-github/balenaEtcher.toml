@@ -1,7 +1,7 @@
 [info]
 app_id = "balenaEtcher"
 name = "balenaEtcher"
-description = "启动U盘烧写工具"
+description = "启动 U 盘烧写工具"
 official_website = "https://github.com/balena-io/etcher/releases"
 platforms = ["windows", "macos", "linux"]
 

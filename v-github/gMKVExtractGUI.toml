@@ -1,7 +1,7 @@
 [info]
 app_id = "gMKVExtractGUI"
 name = "gMKVExtractGUI"
-description = "提取MKV轨道工具"
+description = "提取 MKV 轨道工具"
 official_website = "https://github.com/Gpower2/gMKVExtractGUI/releases"
 platforms = ["windows"]
 

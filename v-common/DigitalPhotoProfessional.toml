@@ -1,7 +1,7 @@
 [info]
 app_id = "DigitalPhotoProfessional"
 name = "Digital Photo Professional"
-description = "佳能RAW编辑软件"
+description = "佳能 RAW 编辑软件"
 official_website = "https://app.ssw.imaging-saas.canon/app/zh/dpp.html"
 platforms = ["macos", "windows"]
 

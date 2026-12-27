@@ -1,7 +1,7 @@
 [info]
 app_id = "dotnet6DRT"
 name = ".NET 6 桌面运行时"
-description = "Windows运行时"
+description = "Windows 桌面运行时"
 official_website = "https://dotnet.microsoft.com/zh-cn/download/dotnet/6.0"
 platforms = ["windows"]
 

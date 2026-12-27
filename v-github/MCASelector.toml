@@ -1,7 +1,7 @@
 [info]
 app_id = "MCASelector"
-name = "MCASelector"
-description = "Minecraft区块编辑工具"
+name = "MCA Selector"
+description = "Minecraft 区块编辑工具"
 official_website = "https://github.com/Querz/mcaselector/releases"
 platforms = ["windows", "macos", "linux"]
 

@@ -1,7 +1,7 @@
 [info]
 app_id = "CSPv5L"
 name = "CLIP STUDIO PAINT v5 一次付清版"
-description = "绘画软件"
+description = "数字绘画软件"
 official_website = "https://www.clipstudio.net/tc/dl/v5/"
 platforms = ["macos", "windows"]
 

@@ -2,7 +2,7 @@
 app_id = "AutumnBox"
 name = "AutumnBox"
 status = ["已归档"]
-description = "ADB工具"
+description = "安卓设备刷机与管理工具"
 official_website = "https://github.com/zsh2401/AutumnBox/releases"
 platforms = ["windows"]
 

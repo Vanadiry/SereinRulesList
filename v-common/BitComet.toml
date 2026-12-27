@@ -1,7 +1,7 @@
 [info]
 app_id = "BitComet"
 name = "BitComet 比特彗星"
-description = "BT下载工具"
+description = "BT 下载工具"
 official_website = "https://www.bitcomet.com"
 platforms = ["macos", "windows"]
 

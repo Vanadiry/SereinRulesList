@@ -5,9 +5,9 @@
     "description": "",
     "baseurl": "",
     "files": {
-        "dotnet6DRT.toml": "b9a71885800b",
-        "dotnet8DRT.toml": "5c015305f394",
-        "dotnet9DRT.toml": "2ebc7e7ed8ad",
-        "dotnet10DRT.toml": "6b279de531f9"
+        "dotnet6DRT.toml": "933f7f7e4d3a",
+        "dotnet8DRT.toml": "509bd3240566",
+        "dotnet9DRT.toml": "e3a551f274f0",
+        "dotnet10DRT.toml": "7511ab61ea34"
     }
 }

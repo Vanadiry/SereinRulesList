@@ -6,12 +6,12 @@
     "baseurl": "",
     "files": {
         "ArCiela.toml": "92730b857577",
-        "FiraCode.toml": "c897dde06970",
+        "FiraCode.toml": "b7017a1fba97",
         "Hymmnos.toml": "d643f4877ab2",
         "JetBrainsMono.toml": "c0c03dcff6fd",
-        "LxgwWenKai.toml": "f37334163ee9",
+        "LxgwWenKai.toml": "a7e381e8fc59",
         "MapleMono.toml": "5d4005f1f489",
-        "source-han-sans.toml": "9c7a45dd23f1",
+        "source-han-sans.toml": "632e2f798fef",
         "SourceCodePro.toml": "60e9b54b0c19",
         "unifont.toml": "7e646c9d17da"
     }

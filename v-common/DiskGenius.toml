@@ -1,7 +1,7 @@
 [info]
 app_id = "DiskGenius"
 name = "DiskGenius"
-description = "功能强大的数据恢复及分区管理软件"
+description = "磁盘分区与数据恢复工具"
 official_website = "https://www.diskgenius.cn/download.php"
 platforms = ["windows"]
 

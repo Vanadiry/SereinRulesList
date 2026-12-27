@@ -1,7 +1,7 @@
 [info]
 app_id = "KOReader"
 name = "KOReader"
-description = "App启动工具"
+description = "电子书阅读器"
 official_website = "https://github.com/koreader/koreader/releases"
 platforms = ["android"]
 
