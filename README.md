@@ -40,4 +40,4 @@ profiles = [
 感谢你愿意为 SereinRulesList 贡献数据，请阅读[贡献指南](CONTRIBUTING.md)。  
 本仓库内容使用 MIT 协议开源，为 SereinRulesList 提交的贡献内容默认以相同协议发布。  
 
-Copyright (c) 2026 Vanadiry
+Copyright © 2026-2027 Vanadiry
